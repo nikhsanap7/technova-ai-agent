@@ -88,3 +88,23 @@ Author of the commits: Nikhil Sanap:
   `evaluation/results/`. No real-Gemini agent evaluation was run.
 - **Human review:** reviewed the merged documents, cited sources, and
   coursework claims before submission.
+
+  ### 5 · Evidence checks and legal review (Neha Chauhan, Dec 2026)
+
+- **Requested by:** Neha Chauhan
+- **Tool:** Claude (Anthropic) used in an earlier team session to produce
+  initial drafts of the evaluation materials and legal notes;
+  edits and text rewrites were carried out by a teammate after discussion.
+- **What mattered:** Evaluating the system fairly across four evidence layers,
+  checking where it fell short or had limits, and classifying the assistant
+  under the EU AI Act and GDPR without overstating personal edits.
+- **Covered parts:**
+  - Block 5 evidence structure, test/retrieval/Gemini evaluation results,
+    including the 29/30 confirmation result and the `U02` case.
+  - Safety and hallucination guards, including the confirmation gate,
+    refusal behaviour and system limits.
+  - Block 6 legal analysis: EU AI Act risk tier, provider versus deployer
+    roles, and GDPR free-tier versus paid-tier requirements, including Article 28.
+- **Verified personally:** Re-ran checks and measurements, ran UI tests.
+- **Human review:** Reviewed and verified by Neha Chauhan so every claim matches.
+
